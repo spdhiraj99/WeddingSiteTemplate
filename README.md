@@ -4,7 +4,9 @@ A static invitation in English, Hindi and Haryanvi with fictional names, dates, 
 
 ## Make your own invitation
 
-Run this from the template folder with Python 3.9 or newer.
+Use Git 2.30 or newer to clone this SHA-256 repository, or [download the ZIP](https://github.com/spdhiraj99/WeddingSiteTemplate/archive/refs/heads/main.zip) and extract it. Git detects SHA-256 automatically.
+
+The setup wizard requires Python 3.9 or newer. Run it from the template folder.
 
 ```sh
 python3 scripts/personalize.py
