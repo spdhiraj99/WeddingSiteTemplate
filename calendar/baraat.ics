@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Arjun and Kavya//Wedding Invitation//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:wedding-203012-baraat@wedding.invalid
+DTSTAMP:20301101T000000Z
+SEQUENCE:1
+SUMMARY:Baraat Prasthan - Arjun & Kavya
+DTSTART:20301220T104500Z
+LOCATION:Courtyard\, Rajasthan
+DESCRIPTION:Baraat Prasthan - Arjun & Kavya. All times IST. Baraat
+  departs Main Gate\, Courtyard for Rose Garden\, Udaipur\; this is
+  departure\, not arrival time. Outfit preference: Your choice. Colours
+  are optional. No end time assigned. Calendar downloads do not update
+  automatically.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://example.org/courtyard
+END:VEVENT
+END:VCALENDAR

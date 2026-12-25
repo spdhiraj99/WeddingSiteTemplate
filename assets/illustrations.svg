@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Original ink drawings for the invitation. Shared viewBox: 0 0 120 120. -->
+  <symbol id="flower" viewBox="0 0 120 120">
+    <path fill="#e6a52e" stroke="none" d="M60 13C72 1 82 14 80 27C99 19 110 35 98 47C116 56 111 75 96 77C105 94 88 105 77 97C72 116 52 116 48 99C32 111 16 98 22 83C3 81 3 60 19 54C4 41 16 23 31 28C29 10 49 4 60 13Z"/>
+    <path d="M59 25C71 16 79 32 74 41C90 33 98 49 85 59C101 65 93 83 79 78C82 95 64 99 58 85C49 98 33 87 39 74C22 79 18 60 33 53C19 42 33 30 45 37C42 22 55 17 59 25Z"/>
+    <path d="M52 47C65 36 80 53 69 67C59 81 41 65 49 54C53 48 63 50 63 58"/>
+    <path d="M60 88L60 110M59 103Q39 101 34 90Q53 88 59 103M63 99Q78 86 87 91Q78 103 63 104"/>
+  </symbol>
+  <symbol id="tilak" viewBox="0 0 120 120">
+    <ellipse cx="60" cy="82" rx="44" ry="15" fill="#f1c8b5"/>
+    <path d="M16 82Q20 103 61 104Q101 101 104 82M28 84Q59 95 94 82"/>
+    <path fill="#c45c3a" d="M43 78Q45 57 57 60Q69 58 71 78Z"/>
+    <path d="M58 20L57 44M49 28L49 39M66 28L66 39M79 71L91 64M80 77L95 74M28 73L35 67"/>
+    <circle cx="57" cy="50" r="2" fill="currentColor"/>
+  </symbol>
+  <symbol id="gift" viewBox="0 0 120 120">
+    <path fill="#eed9b8" d="M25 50L96 45L99 97L28 102Z"/>
+    <path fill="#f8efe0" d="M20 39L99 34L101 49L23 55Z"/>
+    <path d="M55 37L59 100M66 36L70 99M59 36C30 34 32 13 43 17C54 21 59 36 59 36C62 19 74 10 80 18C85 29 64 36 59 36Z"/>
+    <path d="M38 65L45 65M80 76L86 76M35 88L43 87"/>
+  </symbol>
+  <symbol id="dhol" viewBox="0 0 120 120">
+    <path fill="#c45c3a" d="M26 37Q58 21 92 38L92 85Q57 104 26 85Z"/>
+    <ellipse cx="26" cy="61" rx="12" ry="25" fill="#f4e6cb"/>
+    <ellipse cx="92" cy="61" rx="12" ry="25" fill="#f4e6cb"/>
+    <path stroke="#f4e6cb" d="M37 34L51 96L64 29L78 93L83 35M36 91L51 30L65 97L79 32"/>
+    <path d="M18 17L35 31M98 14L86 28M12 106L25 94M108 99L98 92"/>
+  </symbol>
+  <symbol id="kite" viewBox="0 0 120 120">
+    <path fill="#e3a333" d="M59 9L94 46L55 83L22 43Z"/>
+    <path d="M59 9L55 83M22 43Q59 25 94 46M55 83C83 98 15 99 41 113"/>
+    <path fill="#c45c3a" d="M48 89L38 81L40 94L48 89L60 94L58 83Z"/>
+    <path d="M100 25L108 19M16 62L8 66"/>
+  </symbol>
+  <symbol id="plate" viewBox="0 0 120 120">
+    <ellipse cx="58" cy="65" rx="42" ry="35" fill="#f1dbac"/>
+    <ellipse cx="58" cy="65" rx="33" ry="27"/>
+    <path d="M48 60C27 48 42 34 59 49C78 34 90 52 67 60M46 69Q57 76 71 67M105 24L103 100M11 23L9 100M5 24L4 43Q9 51 15 43L17 24M11 24L10 44"/>
+  </symbol>
+  <symbol id="flame" viewBox="0 0 120 120">
+    <path fill="#e5a12d" d="M62 9C74 42 44 37 55 58C72 52 79 42 80 32C108 71 84 87 61 87C32 90 18 65 40 39C37 60 50 62 47 46C43 30 56 22 62 9Z"/>
+    <path d="M55 77C48 67 62 58 64 49C78 68 71 79 63 79M22 93L96 104M23 105L95 92"/>
+  </symbol>
+  <symbol id="chai" viewBox="0 0 120 120">
+    <path fill="#e5a12d" d="M13 53L51 53L47 90L18 90ZM68 53L106 53L101 90L73 90Z"/>
+    <path d="M51 59C73 52 65 79 49 77M106 59C125 55 119 78 104 77M8 96Q34 102 57 95M64 96Q90 102 113 95M28 43C14 31 40 26 27 13M84 43C72 30 96 26 85 13"/>
+    <path d="M23 61L26 81M78 61L81 81" stroke="#fff6e5"/>
+  </symbol>
+  <symbol id="birds" viewBox="0 0 240 120">
+    <path d="M21 76C10 45 35 26 63 38C83 45 88 75 69 86C52 97 33 84 21 76Z" fill="#e2a12d"/>
+    <path d="M78 51L93 58L80 63M20 69L6 61L12 81L26 81M40 86L36 105M52 89L52 103M37 54Q57 47 64 67Q45 79 37 54"/>
+    <circle cx="69" cy="49" r="2" fill="currentColor"/>
+    <path d="M218 77C231 45 203 25 176 38C156 46 153 75 171 86C189 97 208 84 218 77Z" fill="#c45c3a"/>
+    <path d="M162 51L147 58L160 63M219 69L235 61L228 81L214 81M200 86L204 105M188 89L188 103M204 54Q183 47 177 67Q197 79 204 54"/>
+    <circle cx="171" cy="49" r="2" fill="currentColor"/>
+    <path d="M92 60Q120 100 148 60" stroke="#c45c3a"/>
+    <path d="M120 74L114 66L122 61L128 67Z" fill="#c45c3a" stroke="none"/>
+  </symbol>
+</svg>

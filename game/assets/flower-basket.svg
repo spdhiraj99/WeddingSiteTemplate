@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+<title>Marigold basket power-up</title>
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M17 30V22a15 15 0 0 1 30 0v8" fill="none" stroke="#805c3b" stroke-width="4"/>
+<path d="m12 28 7-12 12 12m6-3 13-9-2 17" fill="#557568"/>
+<g fill="#e8ad3e" stroke="#95683c" stroke-width="1.5">
+<circle cx="19" cy="27" r="10"/><circle cx="45" cy="27" r="10"/><circle cx="32" cy="21" r="11"/>
+</g>
+<g fill="#f6d487"><circle cx="19" cy="27" r="5"/><circle cx="45" cy="27" r="5"/><circle cx="32" cy="21" r="6"/></g>
+<g fill="#b76c3f"><circle cx="19" cy="27" r="2"/><circle cx="45" cy="27" r="2"/><circle cx="32" cy="21" r="2.5"/></g>
+<path d="M10 34h44l-6 23H16Z" fill="#bd9061" stroke="#805c3b" stroke-width="2"/>
+<path d="M15 43h34m-32 7h30m-24-13 3 18m15-18-3 18" fill="none" stroke="#e9be84" stroke-width="2"/>
+<path d="M10 34h44" stroke="#805c3b" stroke-width="4"/>
+<path d="M28 35h8v13l-4-3-4 3Z" fill="#b94759"/>
+</g></svg>

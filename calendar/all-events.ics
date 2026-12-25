@@ -1,0 +1,151 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Arjun and Kavya//Wedding Invitation//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Arjun and Kavya - All celebrations
+BEGIN:VEVENT
+UID:wedding-203012-haldi@wedding.invalid
+DTSTAMP:20301101T000000Z
+SEQUENCE:2
+SUMMARY:Haldi Baan - Arjun & Kavya
+DTSTART:20301218T034500Z
+LOCATION:Courtyard\, Rajasthan
+DESCRIPTION:Haldi Baan - Arjun & Kavya. All times IST. Outfit preference: P
+ ink — all shades. Colours are optional. No end time assigned. Calendar d
+ ownloads do not update automatically.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://example.org/courtyard
+END:VEVENT
+BEGIN:VEVENT
+UID:wedding-203012-janeu@wedding.invalid
+DTSTAMP:20301101T000000Z
+SEQUENCE:2
+SUMMARY:Janeu - Arjun & Kavya
+DTSTART:20301218T064500Z
+LOCATION:Courtyard\, Rajasthan
+DESCRIPTION:Janeu - Arjun & Kavya. All times IST. Outfit preference: Ladies
+ : orange or yellow · Men: white. Colours are optional. No end time assign
+ ed. Calendar downloads do not update automatically.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://example.org/courtyard
+END:VEVENT
+BEGIN:VEVENT
+UID:wedding-203012-mehendi@wedding.invalid
+DTSTAMP:20301101T000000Z
+SEQUENCE:1
+SUMMARY:Mehendi - Arjun & Kavya
+DTSTART:20301218T104500Z
+LOCATION:Courtyard\, Rajasthan
+DESCRIPTION:Mehendi - Arjun & Kavya. All times IST. Outfit preference: Gree
+ n. Colours are optional. No end time assigned. Calendar downloads do not u
+ pdate automatically.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://example.org/courtyard
+END:VEVENT
+BEGIN:VEVENT
+UID:wedding-203012-bhaat@wedding.invalid
+DTSTAMP:20301101T000000Z
+SEQUENCE:2
+SUMMARY:Chak Bhaat - Arjun & Kavya
+DTSTART:20301219T054500Z
+LOCATION:Courtyard\, Rajasthan
+DESCRIPTION:Chak Bhaat - Arjun & Kavya. All times IST. Outfit preference: Y
+ our choice. Colours are optional. No end time assigned. Calendar downloads
+  do not update automatically.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://example.org/courtyard
+END:VEVENT
+BEGIN:VEVENT
+UID:wedding-203012-lagan-tilak@wedding.invalid
+DTSTAMP:20301101T000000Z
+SEQUENCE:2
+SUMMARY:Lagna Samaroh - Arjun & Kavya
+DTSTART:20301219T094500Z
+LOCATION:Courtyard\, Rajasthan
+DESCRIPTION:Lagna Samaroh - Arjun & Kavya. All times IST. Outfit preference
+ : Your choice. Colours are optional. No end time assigned. Calendar downlo
+ ads do not update automatically.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://example.org/courtyard
+END:VEVENT
+BEGIN:VEVENT
+UID:wedding-203012-preetibhoj@wedding.invalid
+DTSTAMP:20301101T000000Z
+SEQUENCE:1
+SUMMARY:Preetibhoj - Arjun & Kavya
+DTSTART:20301219T114500Z
+LOCATION:Courtyard\, Rajasthan
+DESCRIPTION:Preetibhoj - Arjun & Kavya. All times IST. Outfit preference: Y
+ our choice. Colours are optional. No end time assigned. Calendar downloads
+  do not update automatically.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://example.org/courtyard
+END:VEVENT
+BEGIN:VEVENT
+UID:wedding-203012-sangeet@wedding.invalid
+DTSTAMP:20301101T000000Z
+SEQUENCE:3
+SUMMARY:Sangeet - Arjun & Kavya
+DTSTART:20301219T134500Z
+LOCATION:Courtyard\, Rajasthan
+DESCRIPTION:Sangeet - Arjun & Kavya. All times IST. Outfit preference: Your
+  choice. Colours are optional. No end time assigned. Calendar downloads do
+  not update automatically.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://example.org/courtyard
+END:VEVENT
+BEGIN:VEVENT
+UID:wedding-203012-nikasi@wedding.invalid
+DTSTAMP:20301101T000000Z
+SEQUENCE:1
+SUMMARY:Nikasi - Arjun & Kavya
+DTSTART:20301220T074500Z
+LOCATION:Courtyard\, Rajasthan
+DESCRIPTION:Nikasi - Arjun & Kavya. All times IST. Outfit preference:
+  Your choice. Colours are optional. No end time assigned. Calendar
+  downloads do not update automatically.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://example.org/courtyard
+END:VEVENT
+BEGIN:VEVENT
+UID:wedding-203012-baraat@wedding.invalid
+DTSTAMP:20301101T000000Z
+SEQUENCE:1
+SUMMARY:Baraat Prasthan - Arjun & Kavya
+DTSTART:20301220T104500Z
+LOCATION:Courtyard\, Rajasthan
+DESCRIPTION:Baraat Prasthan - Arjun & Kavya. All times IST. Baraat
+  departs Main Gate\, Courtyard for Rose Garden\, Udaipur\; this is
+  departure\, not arrival time. Outfit preference: Your choice. Colours
+  are optional. No end time assigned. Calendar downloads do not update
+  automatically.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://example.org/courtyard
+END:VEVENT
+BEGIN:VEVENT
+UID:wedding-203012-wedding-celebration@wedding.invalid
+DTSTAMP:20301101T000000Z
+SEQUENCE:0
+SUMMARY:The Wedding Celebration - Arjun & Kavya
+DTSTART:20301220T110000Z
+LOCATION:Rose Garden\, Udaipur
+DESCRIPTION:The Wedding Celebration starts at 4:30 PM IST on 20 December at
+  Rose Garden\, Udaipur. Includes Baraat welcome\, stage greetings and bles
+ sings\, wedding dinner\, Paanigrahana / Pheras as per the auspicious time\
+ , and Vidaai under the stars. Individual ceremony times and an end time ar
+ e not assigned. Outfit: your choice. Downloads do not update automatically
+ .
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://example.org/garden
+END:VEVENT
+END:VCALENDAR

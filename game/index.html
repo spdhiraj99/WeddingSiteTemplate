@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#243c53"><meta name="description" content="Joota Chori: a little wedding platformer for Arjun and Kavya. Grab the laddoo, dodge the groomsmen, and escape with the shoes."><link rel="icon" href="assets/chori-juttis.svg" type="image/svg+xml"><title>Joota Chori — Arjun &amp; Kavya</title><link rel="stylesheet" href="chori.css"></head>
+<body>
+<main id="menu" class="menu">
+ <header><a href="../#game" data-t="back">← The invitation</a><div class="languages"><button data-lang="en">EN</button><button data-lang="hi">हिंदी</button><button data-lang="bgc">हरियाणवी</button></div></header>
+ <div class="intro"><span class="eyebrow">ARJUN &amp; KAVYA · 20.12.2030</span><img src="assets/chori-juttis.svg" width="90" height="90" alt=""><h1 data-t="title">Joota Chori</h1><p data-t="tagline">The shoes are yours. The escape is up to you.</p></div>
+ <div class="evolution" aria-label="Power-ups"><span><img src="assets/chori-chibi.svg" alt="" class="mini-sprite"><b data-t="small">Chibi</b></span><i aria-hidden="true">→</i><span><img src="assets/laddoo.svg" alt=""><b data-t="grow">Laddoo: grow!</b></span><i aria-hidden="true">→</i><span><img src="assets/flower-basket.svg" alt=""><b data-t="flower">Flowers: shoot!</b></span></div>
+ <div id="levels" class="levels"></div><button id="start-run" class="start-run">Start the escape</button>
+ <p class="instructions" data-t="instructions">Move with ← →. Hold Jump for a higher leap. Hit a teal ? box from below. Small form gets a laddoo; grown form gets flowers. Stay ahead of Arjun and take the ground or upper route. Land on a groomsman’s turban to squash him. Reach the wedding gate before time runs out!</p>
+ <p class="keyboard" data-t="keyboard">Keyboard: ← → / A D · Space to jump · F to shoot · Esc to pause</p>
+ <footer><button id="menu-sound" class="text-button"></button><a href="chase.html" data-t="oldGame">Original courtyard chase ↗</a></footer>
+ <p id="storage-note" role="status" hidden data-t="storage">This browser cannot save your best times. You can still play.</p><p id="load-error" role="alert" hidden data-t="loadError">The courtyard couldn’t load. Please reload and try again.</p><noscript>This game needs JavaScript. <a href="../">Back to the invitation</a>.</noscript>
+</main>
+<section id="play" hidden aria-label="Joota Chori">
+ <header class="hud"><div><strong id="level-name"></strong><small id="status"></small></div><strong id="timer" aria-label="Time remaining">1:50</strong><div class="hud-buttons"><button id="sound"></button><button id="pause" data-t="pause">Pause</button></div></header>
+ <div id="arena"><div id="board"></div><span id="chaser-cue" role="img" hidden></span><p id="toast" role="status" aria-live="polite"></p><div id="ready" aria-hidden="true"></div></div>
+ <div class="controls"><div class="dpad" role="group" aria-label="Movement"><button data-control="left" data-label="left">←</button><button data-control="right" data-label="right">→</button></div><div class="actions"><button data-control="shoot" id="shoot" hidden><span aria-hidden="true">✿</span><b data-t="shoot">Shoot</b></button><button data-control="jump" id="jump"><span aria-hidden="true">↟</span><b data-t="jump">Jump</b></button></div></div>
+
+</section>
+<dialog id="pause-dialog" aria-labelledby="pause-title"><p class="eyebrow">JOOTA CHORI</p><h2 id="pause-title" data-t="paused">The shoes can wait.</h2><p data-t="pausedText">Your timer is paused.</p><div class="dialog-actions"><button id="resume" data-t="resume">Keep playing</button><button id="leave" data-t="levels">Choose a level</button></div></dialog>
+<dialog id="result-dialog" aria-labelledby="result-title"><div id="result-emblem" aria-hidden="true"><img src="assets/chori-juttis.svg" width="112" height="80" alt=""></div><h2 id="result-title"></h2><p id="result-text"></p><div class="dialog-actions"><button id="next" data-t="next" hidden>Continue</button><button id="retry" data-t="retry">Try again</button><button id="result-menu" data-t="levels">Choose a level</button></div></dialog>
+<script src="vendor/phaser-3.90.0.min.js"></script><script type="module" src="chori.js"></script>
+</body></html>

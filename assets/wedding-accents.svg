@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <symbol id="marigold" viewBox="0 0 40 40">
+    <g fill="currentColor"><ellipse cx="20" cy="11" rx="5" ry="9"/><ellipse cx="20" cy="29" rx="5" ry="9"/><ellipse cx="11" cy="20" rx="9" ry="5"/><ellipse cx="29" cy="20" rx="9" ry="5"/><ellipse cx="20" cy="11" rx="5" ry="9" transform="rotate(45 20 20)"/><ellipse cx="20" cy="29" rx="5" ry="9" transform="rotate(45 20 20)"/><ellipse cx="11" cy="20" rx="9" ry="5" transform="rotate(45 20 20)"/><ellipse cx="29" cy="20" rx="9" ry="5" transform="rotate(45 20 20)"/></g><circle cx="20" cy="20" r="6" fill="#f6f0e4"/><circle cx="20" cy="20" r="3" fill="currentColor"/>
+  </symbol>
+  <symbol id="toran" viewBox="0 0 320 90">
+    <path d="M8 12Q80 62 160 22Q240 62 312 12" fill="none" stroke="#9b663b" stroke-width="2" stroke-linecap="round"/>
+    <g fill="#6b8155" stroke="#4e674c" stroke-width="1.2"><path d="M35 29Q16 46 34 67Q46 47 35 29Z"/><path d="M113 39Q94 56 111 78Q125 58 113 39Z"/><path d="M207 39Q193 58 209 78Q225 56 207 39Z"/><path d="M285 29Q273 47 286 67Q303 46 285 29Z"/></g>
+    <g stroke="#4e674c" fill="none"><path d="M35 33L34 62M113 44L111 73M207 44L209 73M285 34L286 62"/></g>
+    <g fill="#df9d32" stroke="#b9672e" stroke-width="1.2">
+      <path d="M67 31L67 65M160 24L160 73M253 31L253 65"/>
+      <circle cx="67" cy="38" r="8"/><circle cx="67" cy="51" r="8"/><circle cx="67" cy="64" r="8"/>
+      <circle cx="160" cy="31" r="8"/><circle cx="160" cy="45" r="8"/><circle cx="160" cy="59" r="8"/><circle cx="160" cy="73" r="8"/>
+      <circle cx="253" cy="38" r="8"/><circle cx="253" cy="51" r="8"/><circle cx="253" cy="64" r="8"/>
+    </g>
+    <g fill="#b6472b"><circle cx="67" cy="38" r="2"/><circle cx="67" cy="51" r="2"/><circle cx="67" cy="64" r="2"/><circle cx="160" cy="31" r="2"/><circle cx="160" cy="45" r="2"/><circle cx="160" cy="59" r="2"/><circle cx="160" cy="73" r="2"/><circle cx="253" cy="38" r="2"/><circle cx="253" cy="51" r="2"/><circle cx="253" cy="64" r="2"/></g>
+  </symbol>
+  <symbol id="monogram" viewBox="0 0 120 120">
+    <g stroke="currentColor" stroke-width="5" fill="none">
+      <circle cx="43" cy="62" r="32"/>
+      <circle cx="77" cy="62" r="32"/>
+    </g>
+  </symbol>
+  <symbol id="rings" viewBox="0 0 120 120">
+    <g fill="none" stroke="#ad8a54" stroke-width="3"><ellipse cx="46" cy="69" rx="25" ry="29" transform="rotate(-24 46 69)"/><ellipse cx="76" cy="69" rx="25" ry="29" transform="rotate(24 76 69)"/></g><path d="M32 41L39 28L52 29L59 42L45 52Z" fill="#f6f0e4" stroke="#293d62" stroke-width="2"/><path d="M32 41L59 42M39 28L45 52L52 29M80 21L80 30M91 29L97 22M97 40L106 40" fill="none" stroke="#ad8a54" stroke-width="1.5"/>
+  </symbol>
+  <symbol id="letter" viewBox="0 0 120 120">
+    <path d="M10 39L60 9L110 39V101H10Z" fill="#e7d9bc" stroke="#293d62" stroke-width="1.5"/><path d="M25 65V19H95V65" fill="#fffbf1" stroke="#ad8a54" stroke-width="1.5"/><path d="M10 40L60 73L110 40M10 101L46 64M110 101L74 64" fill="none" stroke="#293d62" stroke-width="1.5"/><circle cx="60" cy="74" r="12" fill="#b6472b"/><path d="M53 75Q60 61 67 75Q60 89 53 75Z" fill="none" stroke="#f6f0e4"/><path d="M39 33Q62 25 81 34M39 42H80M46 50H73" fill="none" stroke="#ad8a54" stroke-width="2"/>
+  </symbol>
+  <symbol id="kalire" viewBox="0 0 120 120">
+    <g fill="none" stroke="#ad8a54" stroke-width="2" stroke-linecap="round"><path d="M59 28C25 15 32 2 48 12L60 27C95 6 94 34 61 28M59 28L33 61M61 28L86 61M60 28L60 85"/><path d="M23 61Q33 38 44 61Z" fill="#e2a22d"/><path d="M76 61Q86 38 97 61Z" fill="#e2a22d"/><path d="M49 85Q60 59 72 85Z" fill="#b6472b"/><path d="M25 63V76M33 63V83M41 63V76M78 63V76M86 63V83M94 63V76M52 87V101M60 87V109M69 87V101"/></g><g fill="#e2a22d"><circle cx="25" cy="78" r="3"/><circle cx="33" cy="85" r="3"/><circle cx="41" cy="78" r="3"/><circle cx="78" cy="78" r="3"/><circle cx="86" cy="85" r="3"/><circle cx="94" cy="78" r="3"/><circle cx="52" cy="103" r="3"/><circle cx="60" cy="111" r="3"/><circle cx="69" cy="103" r="3"/></g>
+  </symbol>
+  <symbol id="mandap" viewBox="0 0 120 120">
+    <path d="M12 37Q60-9 108 37L99 44H21Z" fill="#e5c6b1" stroke="#b6472b" stroke-width="2"/><path d="M20 45V100M28 45V100M92 45V100M100 45V100M11 102H109M17 109H103" fill="none" stroke="#293d62" stroke-width="3"/><path d="M28 46Q60 64 92 46M35 50V65M47 54V69M60 56V72M73 54V69M85 50V65" fill="none" stroke="#ad8a54" stroke-width="2"/><g fill="#e2a22d"><circle cx="35" cy="65" r="3"/><circle cx="47" cy="69" r="3"/><circle cx="60" cy="72" r="3"/><circle cx="73" cy="69" r="3"/><circle cx="85" cy="65" r="3"/></g><path d="M46 96H74L70 104H50Z" fill="#ad8a54"/><path d="M60 96C40 89 59 82 56 74C74 82 79 92 60 96Z" fill="#b6472b"/><path d="M60 96Q53 88 64 84Q69 92 60 96Z" fill="#e2a22d"/>
+  </symbol>
+  <symbol id="gamepad" viewBox="0 0 40 40"><path d="M12 11H28Q33 11 35 18L37 29Q37 34 32 32L25 26H15L8 32Q3 34 3 29L5 18Q7 11 12 11Z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 16V24M8 20H16" stroke="currentColor" stroke-width="2"/><g fill="currentColor"><circle cx="27" cy="17" r="2"/><circle cx="31" cy="22" r="2"/></g></symbol>
+</svg>

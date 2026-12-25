@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Arjun and Kavya//Wedding Invitation//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:wedding-203012-nikasi-baraat@wedding.invalid
+DTSTAMP:20301101T000000Z
+SEQUENCE:1
+SUMMARY:Withdrawn SAMPLE time - nikasi-baraat
+DTSTART:20301220T123000Z
+DESCRIPTION:Only the previous invented sample calendar slot is withdrawn. T
+ he celebration is NOT cancelled. Nikasi and Baraat now have separate confi
+ rmed entries.
+STATUS:CANCELLED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

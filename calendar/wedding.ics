@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Arjun and Kavya//Wedding Invitation//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:wedding-203012-wedding@wedding.invalid
+DTSTAMP:20301101T000000Z
+SEQUENCE:2
+SUMMARY:Arjun & Kavya - Wedding day
+DTSTART;VALUE=DATE:20301220
+DTEND;VALUE=DATE:20301221
+LOCATION:Rose Garden\, Udaipur
+DESCRIPTION:All-day save-the-date reminder. The Wedding Celebration starts 
+ at 4:30 PM IST on 20 December at Rose Garden\, Udaipur. Includes Baraat we
+ lcome\, stage greetings and blessings\, wedding dinner\, Paanigrahana / Ph
+ eras as per the auspicious time\, and Vidaai under the stars. Individual c
+ eremony times and an end time are not assigned. Outfit: your choice. Downl
+ oads do not update automatically.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://example.org/garden
+END:VEVENT
+END:VCALENDAR

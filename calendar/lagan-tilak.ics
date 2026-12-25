@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Arjun and Kavya//Wedding Invitation//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:wedding-203012-lagan-tilak@wedding.invalid
+DTSTAMP:20301101T000000Z
+SEQUENCE:2
+SUMMARY:Lagna Samaroh - Arjun & Kavya
+DTSTART:20301219T094500Z
+LOCATION:Courtyard\, Rajasthan
+DESCRIPTION:Lagna Samaroh - Arjun & Kavya. All times IST. Outfit preference
+ : Your choice. Colours are optional. No end time assigned. Calendar downlo
+ ads do not update automatically.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://example.org/courtyard
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Arjun and Kavya//Wedding Invitation//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:wedding-203012-pheras@wedding.invalid
+DTSTAMP:20301101T000000Z
+SEQUENCE:1
+SUMMARY:Withdrawn SAMPLE time - pheras
+DTSTART:20301220T170000Z
+DESCRIPTION:Only the previous invented sample calendar slot is withdrawn. T
+ he celebration is NOT cancelled. The event remains planned\; actual timing
+  and venue are still to be confirmed.
+STATUS:CANCELLED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Arjun and Kavya//Wedding Invitation//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:wedding-203012-haldi@wedding.invalid
+DTSTAMP:20301101T000000Z
+SEQUENCE:2
+SUMMARY:Haldi Baan - Arjun & Kavya
+DTSTART:20301218T034500Z
+LOCATION:Courtyard\, Rajasthan
+DESCRIPTION:Haldi Baan - Arjun & Kavya. All times IST. Outfit preference: P
+ ink — all shades. Colours are optional. No end time assigned. Calendar d
+ ownloads do not update automatically.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://example.org/courtyard
+END:VEVENT
+END:VCALENDAR

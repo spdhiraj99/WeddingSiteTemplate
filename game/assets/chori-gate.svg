@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="255" viewBox="0 0 220 255">
+<title>Marigold wedding gate</title>
+<g stroke-linecap="round" stroke-linejoin="round">
+<ellipse cx="110" cy="242" rx="92" ry="7" fill="#394f4b" opacity=".13"/>
+<path d="M30 240V91Q30 24 110 20Q190 24 190 91V240" fill="none" stroke="#557568" stroke-width="20"/>
+<path d="M39 237V93Q39 38 110 32Q181 38 181 93V237" fill="none" stroke="#dfbd88" stroke-width="3"/>
+<path d="M32 97Q45 28 110 34Q175 28 188 97Q153 87 143 58Q110 98 77 58Q67 87 32 97" fill="#b94759" stroke="#86394c" stroke-width="2"/>
+<path d="M39 93Q68 81 77 58Q110 89 143 58Q152 81 181 93" fill="none" stroke="#f4d599" stroke-width="3"/>
+<path d="M30 106v111m160-111v111" stroke="#e8ad3e" stroke-width="9" stroke-dasharray="3 10"/>
+<path d="M22 225h16v15H22Zm160 0h16v15h-16" fill="#dfbd88" stroke="#805c3b" stroke-width="2"/>
+<path d="M81 120h58v38H81Z" fill="#f6f0e4" stroke="#dfbd88" stroke-width="2"/>
+<path d="M94 139h30m-9-8 10 8-10 8" fill="none" stroke="#557568" stroke-width="4"/>
+<path d="M58 238h104" stroke="#dfbd88" stroke-width="4"/>
+<g fill="#e8ad3e" stroke="#95683c" stroke-width="2"><circle cx="30" cy="104" r="8"/><circle cx="190" cy="104" r="8"/><circle cx="110" cy="24" r="10"/></g>
+<g fill="#f6d487"><circle cx="30" cy="104" r="3"/><circle cx="190" cy="104" r="3"/><circle cx="110" cy="24" r="4"/></g>
+</g></svg>

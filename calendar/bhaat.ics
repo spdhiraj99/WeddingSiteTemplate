@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Arjun and Kavya//Wedding Invitation//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:wedding-203012-bhaat@wedding.invalid
+DTSTAMP:20301101T000000Z
+SEQUENCE:2
+SUMMARY:Chak Bhaat - Arjun & Kavya
+DTSTART:20301219T054500Z
+LOCATION:Courtyard\, Rajasthan
+DESCRIPTION:Chak Bhaat - Arjun & Kavya. All times IST. Outfit preference: Y
+ our choice. Colours are optional. No end time assigned. Calendar downloads
+  do not update automatically.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://example.org/courtyard
+END:VEVENT
+END:VCALENDAR

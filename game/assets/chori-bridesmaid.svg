@@ -1,0 +1,433 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1536" height="80" viewBox="0 0 1536 80"><g transform="translate(0 -0.00)" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M27 61L27.00 69L27.00 71.00" fill="none" stroke="#765148" stroke-width="4"/>
+  <path d="M25.00 70.00Q28.00 72.00 31.00 70.00L32.00 72.00Q28.00 74.00 25.00 72.00Z" fill="#753d44" stroke="#d5aa61" stroke-width=".7"/>
+  <path d="M36 61L36.00 69L36.00 76.00" fill="none" stroke="#a66d50" stroke-width="4"/>
+  <path d="M34.00 75.00Q37.00 77.00 40.00 75.00L41.00 77.00Q37.00 79.00 34.00 77.00Z" fill="#753d44" stroke="#d5aa61" stroke-width=".7"/>
+  <path d="M23 33L18.00 47" stroke="#a66d50" stroke-width="5"/>
+  <path d="M25 30Q32 27 39 30L48.00 65Q33 71 16 65Z" fill="#b94759" stroke="#86394c" stroke-width="1.2"/>
+  <path d="M19 64Q32 69 46 64M26 37L23 63M35 38L38 64" fill="none" stroke="#e7b85e" stroke-width="1.7"/>
+  <path d="M24 30L40 59L44 64L30 30" fill="#e2a854"/>
+  <path d="M38 34L42.00 43L46.00 40" fill="none" stroke="#bb835b" stroke-width="4.5"/>
+  <ellipse cx="32" cy="17" rx="10" ry="11" fill="#bb835b"/>
+  <path d="M43 16L46 20L41 22" fill="#bb835b"/>
+  <path d="M22 21Q17 -1 34 2Q47 4 42 14Q32 5 25.0 20Z" fill="#332b33"/>
+  <path d="M20.0 20Q18 38 22.00 48" fill="none" stroke="#332b33" stroke-width="5"/>
+  <circle cx="22.0" cy="26" r="2" fill="#e9bc61"/>
+  <circle cx="38.5" cy="18" r="1.4" fill="#302931"/>
+  <path d="M39.0 25q3 1 5-1" fill="none" stroke="#7d4148" stroke-width="1"/>
+  <circle cx="38.0" cy="13" r="1.4" fill="#a7384e"/>
+  </g><g transform="translate(64 -0.36)" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M27 61L25.60 69L23.89 71.53" fill="none" stroke="#765148" stroke-width="4"/>
+  <path d="M21.89 70.53Q24.89 72.53 27.89 70.53L28.89 72.53Q24.89 74.53 21.89 72.53Z" fill="#753d44" stroke="#d5aa61" stroke-width=".7"/>
+  <path d="M36 61L37.40 69L39.11 76.36" fill="none" stroke="#a66d50" stroke-width="4"/>
+  <path d="M37.11 75.36Q40.11 77.36 43.11 75.36L44.11 77.36Q40.11 79.36 37.11 77.36Z" fill="#753d44" stroke="#d5aa61" stroke-width=".7"/>
+  <path d="M23 33L16.91 47" stroke="#a66d50" stroke-width="5"/>
+  <path d="M25 30Q32 27 39 30L48.47 65Q33 71 16 65Z" fill="#b94759" stroke="#86394c" stroke-width="1.2"/>
+  <path d="M19 64Q32 69 46 64M26 37L23 63M35 38L38 64" fill="none" stroke="#e7b85e" stroke-width="1.7"/>
+  <path d="M24 30L40 59L44 64L30 30" fill="#e2a854"/>
+  <path d="M38 34L42.93 43L46.93 40" fill="none" stroke="#bb835b" stroke-width="4.5"/>
+  <ellipse cx="32" cy="17" rx="10" ry="11" fill="#bb835b"/>
+  <path d="M43 16L46 20L41 22" fill="#bb835b"/>
+  <path d="M22 21Q17 -1 34 2Q47 4 42 14Q32 5 25.0 20Z" fill="#332b33"/>
+  <path d="M20.0 20Q18 38 22.31 48" fill="none" stroke="#332b33" stroke-width="5"/>
+  <circle cx="22.0" cy="26" r="2" fill="#e9bc61"/>
+  <circle cx="38.5" cy="18" r="1.4" fill="#302931"/>
+  <path d="M39.0 25q3 1 5-1" fill="none" stroke="#7d4148" stroke-width="1"/>
+  <circle cx="38.0" cy="13" r="1.4" fill="#a7384e"/>
+  </g><g transform="translate(128 -0.70)" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M27 61L24.30 69L21.00 72.37" fill="none" stroke="#765148" stroke-width="4"/>
+  <path d="M19.00 71.37Q22.00 73.37 25.00 71.37L26.00 73.37Q22.00 75.37 19.00 73.37Z" fill="#753d44" stroke="#d5aa61" stroke-width=".7"/>
+  <path d="M36 61L38.70 69L42.00 76.70" fill="none" stroke="#a66d50" stroke-width="4"/>
+  <path d="M40.00 75.70Q43.00 77.70 46.00 75.70L47.00 77.70Q43.00 79.70 40.00 77.70Z" fill="#753d44" stroke="#d5aa61" stroke-width=".7"/>
+  <path d="M23 33L15.90 47" stroke="#a66d50" stroke-width="5"/>
+  <path d="M25 30Q32 27 39 30L48.90 65Q33 71 16 65Z" fill="#b94759" stroke="#86394c" stroke-width="1.2"/>
+  <path d="M19 64Q32 69 46 64M26 37L23 63M35 38L38 64" fill="none" stroke="#e7b85e" stroke-width="1.7"/>
+  <path d="M24 30L40 59L44 64L30 30" fill="#e2a854"/>
+  <path d="M38 34L43.80 43L47.80 40" fill="none" stroke="#bb835b" stroke-width="4.5"/>
+  <ellipse cx="32" cy="17" rx="10" ry="11" fill="#bb835b"/>
+  <path d="M43 16L46 20L41 22" fill="#bb835b"/>
+  <path d="M22 21Q17 -1 34 2Q47 4 42 14Q32 5 25.0 20Z" fill="#332b33"/>
+  <path d="M20.0 20Q18 38 22.60 48" fill="none" stroke="#332b33" stroke-width="5"/>
+  <circle cx="22.0" cy="26" r="2" fill="#e9bc61"/>
+  <circle cx="38.5" cy="18" r="1.4" fill="#302931"/>
+  <path d="M39.0 25q3 1 5-1" fill="none" stroke="#7d4148" stroke-width="1"/>
+  <circle cx="38.0" cy="13" r="1.4" fill="#a7384e"/>
+  </g><g transform="translate(192 -0.99)" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M27 61L23.18 69L18.51 73.45" fill="none" stroke="#765148" stroke-width="4"/>
+  <path d="M16.51 72.45Q19.51 74.45 22.51 72.45L23.51 74.45Q19.51 76.45 16.51 74.45Z" fill="#753d44" stroke="#d5aa61" stroke-width=".7"/>
+  <path d="M36 61L39.82 69L44.49 76.99" fill="none" stroke="#a66d50" stroke-width="4"/>
+  <path d="M42.49 75.99Q45.49 77.99 48.49 75.99L49.49 77.99Q45.49 79.99 42.49 77.99Z" fill="#753d44" stroke="#d5aa61" stroke-width=".7"/>
+  <path d="M23 33L15.03 47" stroke="#a66d50" stroke-width="5"/>
+  <path d="M25 30Q32 27 39 30L49.27 65Q33 71 16 65Z" fill="#b94759" stroke="#86394c" stroke-width="1.2"/>
+  <path d="M19 64Q32 69 46 64M26 37L23 63M35 38L38 64" fill="none" stroke="#e7b85e" stroke-width="1.7"/>
+  <path d="M24 30L40 59L44 64L30 30" fill="#e2a854"/>
+  <path d="M38 34L44.55 43L48.55 40" fill="none" stroke="#bb835b" stroke-width="4.5"/>
+  <ellipse cx="32" cy="17" rx="10" ry="11" fill="#bb835b"/>
+  <path d="M43 16L46 20L41 22" fill="#bb835b"/>
+  <path d="M22 21Q17 -1 34 2Q47 4 42 14Q32 5 25.0 20Z" fill="#332b33"/>
+  <path d="M20.0 20Q18 38 22.85 48" fill="none" stroke="#332b33" stroke-width="5"/>
+  <circle cx="22.0" cy="26" r="2" fill="#e9bc61"/>
+  <circle cx="38.5" cy="18" r="1.4" fill="#302931"/>
+  <path d="M39.0 25q3 1 5-1" fill="none" stroke="#7d4148" stroke-width="1"/>
+  <circle cx="38.0" cy="13" r="1.4" fill="#a7384e"/>
+  </g><g transform="translate(256 -1.21)" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M27 61L22.32 69L16.61 74.71" fill="none" stroke="#765148" stroke-width="4"/>
+  <path d="M14.61 73.71Q17.61 75.71 20.61 73.71L21.61 75.71Q17.61 77.71 14.61 75.71Z" fill="#753d44" stroke="#d5aa61" stroke-width=".7"/>
+  <path d="M36 61L40.68 69L46.39 77.21" fill="none" stroke="#a66d50" stroke-width="4"/>
+  <path d="M44.39 76.21Q47.39 78.21 50.39 76.21L51.39 78.21Q47.39 80.21 44.39 78.21Z" fill="#753d44" stroke="#d5aa61" stroke-width=".7"/>
+  <path d="M23 33L14.36 47" stroke="#a66d50" stroke-width="5"/>
+  <path d="M25 30Q32 27 39 30L49.56 65Q33 71 16 65Z" fill="#b94759" stroke="#86394c" stroke-width="1.2"/>
+  <path d="M19 64Q32 69 46 64M26 37L23 63M35 38L38 64" fill="none" stroke="#e7b85e" stroke-width="1.7"/>
+  <path d="M24 30L40 59L44 64L30 30" fill="#e2a854"/>
+  <path d="M38 34L45.12 43L49.12 40" fill="none" stroke="#bb835b" stroke-width="4.5"/>
+  <ellipse cx="32" cy="17" rx="10" ry="11" fill="#bb835b"/>
+  <path d="M43 16L46 20L41 22" fill="#bb835b"/>
+  <path d="M22 21Q17 -1 34 2Q47 4 42 14Q32 5 25.0 20Z" fill="#332b33"/>
+  <path d="M20.0 20Q18 38 23.04 48" fill="none" stroke="#332b33" stroke-width="5"/>
+  <circle cx="22.0" cy="26" r="2" fill="#e9bc61"/>
+  <circle cx="38.5" cy="18" r="1.4" fill="#302931"/>
+  <path d="M39.0 25q3 1 5-1" fill="none" stroke="#7d4148" stroke-width="1"/>
+  <circle cx="38.0" cy="13" r="1.4" fill="#a7384e"/>
+  </g><g transform="translate(320 -1.35)" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M27 61L21.78 69L15.41 76.06" fill="none" stroke="#765148" stroke-width="4"/>
+  <path d="M13.41 75.06Q16.41 77.06 19.41 75.06L20.41 77.06Q16.41 79.06 13.41 77.06Z" fill="#753d44" stroke="#d5aa61" stroke-width=".7"/>
+  <path d="M36 61L41.22 69L47.59 77.35" fill="none" stroke="#a66d50" stroke-width="4"/>
+  <path d="M45.59 76.35Q48.59 78.35 51.59 76.35L52.59 78.35Q48.59 80.35 45.59 78.35Z" fill="#753d44" stroke="#d5aa61" stroke-width=".7"/>
+  <path d="M23 33L13.94 47" stroke="#a66d50" stroke-width="5"/>
+  <path d="M25 30Q32 27 39 30L49.74 65Q33 71 16 65Z" fill="#b94759" stroke="#86394c" stroke-width="1.2"/>
+  <path d="M19 64Q32 69 46 64M26 37L23 63M35 38L38 64" fill="none" stroke="#e7b85e" stroke-width="1.7"/>
+  <path d="M24 30L40 59L44 64L30 30" fill="#e2a854"/>
+  <path d="M38 34L45.48 43L49.48 40" fill="none" stroke="#bb835b" stroke-width="4.5"/>
+  <ellipse cx="32" cy="17" rx="10" ry="11" fill="#bb835b"/>
+  <path d="M43 16L46 20L41 22" fill="#bb835b"/>
+  <path d="M22 21Q17 -1 34 2Q47 4 42 14Q32 5 25.0 20Z" fill="#332b33"/>
+  <path d="M20.0 20Q18 38 23.16 48" fill="none" stroke="#332b33" stroke-width="5"/>
+  <circle cx="22.0" cy="26" r="2" fill="#e9bc61"/>
+  <circle cx="38.5" cy="18" r="1.4" fill="#302931"/>
+  <path d="M39.0 25q3 1 5-1" fill="none" stroke="#7d4148" stroke-width="1"/>
+  <circle cx="38.0" cy="13" r="1.4" fill="#a7384e"/>
+  </g><g transform="translate(384 -1.40)" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M27 61L21.60 69L15.00 77.40" fill="none" stroke="#765148" stroke-width="4"/>
+  <path d="M13.00 76.40Q16.00 78.40 19.00 76.40L20.00 78.40Q16.00 80.40 13.00 78.40Z" fill="#753d44" stroke="#d5aa61" stroke-width=".7"/>
+  <path d="M36 61L41.40 69L48.00 77.40" fill="none" stroke="#a66d50" stroke-width="4"/>
+  <path d="M46.00 76.40Q49.00 78.40 52.00 76.40L53.00 78.40Q49.00 80.40 46.00 78.40Z" fill="#753d44" stroke="#d5aa61" stroke-width=".7"/>
+  <path d="M23 33L13.80 47" stroke="#a66d50" stroke-width="5"/>
+  <path d="M25 30Q32 27 39 30L49.80 65Q33 71 16 65Z" fill="#b94759" stroke="#86394c" stroke-width="1.2"/>
+  <path d="M19 64Q32 69 46 64M26 37L23 63M35 38L38 64" fill="none" stroke="#e7b85e" stroke-width="1.7"/>
+  <path d="M24 30L40 59L44 64L30 30" fill="#e2a854"/>
+  <path d="M38 34L45.60 43L49.60 40" fill="none" stroke="#bb835b" stroke-width="4.5"/>
+  <ellipse cx="32" cy="17" rx="10" ry="11" fill="#bb835b"/>
+  <path d="M43 16L46 20L41 22" fill="#bb835b"/>
+  <path d="M22 21Q17 -1 34 2Q47 4 42 14Q32 5 25.0 20Z" fill="#332b33"/>
+  <path d="M20.0 20Q18 38 23.20 48" fill="none" stroke="#332b33" stroke-width="5"/>
+  <circle cx="22.0" cy="26" r="2" fill="#e9bc61"/>
+  <circle cx="38.5" cy="18" r="1.4" fill="#302931"/>
+  <path d="M39.0 25q3 1 5-1" fill="none" stroke="#7d4148" stroke-width="1"/>
+  <circle cx="38.0" cy="13" r="1.4" fill="#a7384e"/>
+  </g><g transform="translate(448 -1.35)" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M27 61L21.78 69L15.41 77.35" fill="none" stroke="#765148" stroke-width="4"/>
+  <path d="M13.41 76.35Q16.41 78.35 19.41 76.35L20.41 78.35Q16.41 80.35 13.41 78.35Z" fill="#753d44" stroke="#d5aa61" stroke-width=".7"/>
+  <path d="M36 61L41.22 69L47.59 76.06" fill="none" stroke="#a66d50" stroke-width="4"/>
+  <path d="M45.59 75.06Q48.59 77.06 51.59 75.06L52.59 77.06Q48.59 79.06 45.59 77.06Z" fill="#753d44" stroke="#d5aa61" stroke-width=".7"/>
+  <path d="M23 33L13.94 47" stroke="#a66d50" stroke-width="5"/>
+  <path d="M25 30Q32 27 39 30L49.74 65Q33 71 16 65Z" fill="#b94759" stroke="#86394c" stroke-width="1.2"/>
+  <path d="M19 64Q32 69 46 64M26 37L23 63M35 38L38 64" fill="none" stroke="#e7b85e" stroke-width="1.7"/>
+  <path d="M24 30L40 59L44 64L30 30" fill="#e2a854"/>
+  <path d="M38 34L45.48 43L49.48 40" fill="none" stroke="#bb835b" stroke-width="4.5"/>
+  <ellipse cx="32" cy="17" rx="10" ry="11" fill="#bb835b"/>
+  <path d="M43 16L46 20L41 22" fill="#bb835b"/>
+  <path d="M22 21Q17 -1 34 2Q47 4 42 14Q32 5 25.0 20Z" fill="#332b33"/>
+  <path d="M20.0 20Q18 38 23.16 48" fill="none" stroke="#332b33" stroke-width="5"/>
+  <circle cx="22.0" cy="26" r="2" fill="#e9bc61"/>
+  <circle cx="38.5" cy="18" r="1.4" fill="#302931"/>
+  <path d="M39.0 25q3 1 5-1" fill="none" stroke="#7d4148" stroke-width="1"/>
+  <circle cx="38.0" cy="13" r="1.4" fill="#a7384e"/>
+  </g><g transform="translate(512 -1.21)" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M27 61L22.32 69L16.61 77.21" fill="none" stroke="#765148" stroke-width="4"/>
+  <path d="M14.61 76.21Q17.61 78.21 20.61 76.21L21.61 78.21Q17.61 80.21 14.61 78.21Z" fill="#753d44" stroke="#d5aa61" stroke-width=".7"/>
+  <path d="M36 61L40.68 69L46.39 74.71" fill="none" stroke="#a66d50" stroke-width="4"/>
+  <path d="M44.39 73.71Q47.39 75.71 50.39 73.71L51.39 75.71Q47.39 77.71 44.39 75.71Z" fill="#753d44" stroke="#d5aa61" stroke-width=".7"/>
+  <path d="M23 33L14.36 47" stroke="#a66d50" stroke-width="5"/>
+  <path d="M25 30Q32 27 39 30L49.56 65Q33 71 16 65Z" fill="#b94759" stroke="#86394c" stroke-width="1.2"/>
+  <path d="M19 64Q32 69 46 64M26 37L23 63M35 38L38 64" fill="none" stroke="#e7b85e" stroke-width="1.7"/>
+  <path d="M24 30L40 59L44 64L30 30" fill="#e2a854"/>
+  <path d="M38 34L45.12 43L49.12 40" fill="none" stroke="#bb835b" stroke-width="4.5"/>
+  <ellipse cx="32" cy="17" rx="10" ry="11" fill="#bb835b"/>
+  <path d="M43 16L46 20L41 22" fill="#bb835b"/>
+  <path d="M22 21Q17 -1 34 2Q47 4 42 14Q32 5 25.0 20Z" fill="#332b33"/>
+  <path d="M20.0 20Q18 38 23.04 48" fill="none" stroke="#332b33" stroke-width="5"/>
+  <circle cx="22.0" cy="26" r="2" fill="#e9bc61"/>
+  <circle cx="38.5" cy="18" r="1.4" fill="#302931"/>
+  <path d="M39.0 25q3 1 5-1" fill="none" stroke="#7d4148" stroke-width="1"/>
+  <circle cx="38.0" cy="13" r="1.4" fill="#a7384e"/>
+  </g><g transform="translate(576 -0.99)" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M27 61L23.18 69L18.51 76.99" fill="none" stroke="#765148" stroke-width="4"/>
+  <path d="M16.51 75.99Q19.51 77.99 22.51 75.99L23.51 77.99Q19.51 79.99 16.51 77.99Z" fill="#753d44" stroke="#d5aa61" stroke-width=".7"/>
+  <path d="M36 61L39.82 69L44.49 73.45" fill="none" stroke="#a66d50" stroke-width="4"/>
+  <path d="M42.49 72.45Q45.49 74.45 48.49 72.45L49.49 74.45Q45.49 76.45 42.49 74.45Z" fill="#753d44" stroke="#d5aa61" stroke-width=".7"/>
+  <path d="M23 33L15.03 47" stroke="#a66d50" stroke-width="5"/>
+  <path d="M25 30Q32 27 39 30L49.27 65Q33 71 16 65Z" fill="#b94759" stroke="#86394c" stroke-width="1.2"/>
+  <path d="M19 64Q32 69 46 64M26 37L23 63M35 38L38 64" fill="none" stroke="#e7b85e" stroke-width="1.7"/>
+  <path d="M24 30L40 59L44 64L30 30" fill="#e2a854"/>
+  <path d="M38 34L44.55 43L48.55 40" fill="none" stroke="#bb835b" stroke-width="4.5"/>
+  <ellipse cx="32" cy="17" rx="10" ry="11" fill="#bb835b"/>
+  <path d="M43 16L46 20L41 22" fill="#bb835b"/>
+  <path d="M22 21Q17 -1 34 2Q47 4 42 14Q32 5 25.0 20Z" fill="#332b33"/>
+  <path d="M20.0 20Q18 38 22.85 48" fill="none" stroke="#332b33" stroke-width="5"/>
+  <circle cx="22.0" cy="26" r="2" fill="#e9bc61"/>
+  <circle cx="38.5" cy="18" r="1.4" fill="#302931"/>
+  <path d="M39.0 25q3 1 5-1" fill="none" stroke="#7d4148" stroke-width="1"/>
+  <circle cx="38.0" cy="13" r="1.4" fill="#a7384e"/>
+  </g><g transform="translate(640 -0.70)" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M27 61L24.30 69L21.00 76.70" fill="none" stroke="#765148" stroke-width="4"/>
+  <path d="M19.00 75.70Q22.00 77.70 25.00 75.70L26.00 77.70Q22.00 79.70 19.00 77.70Z" fill="#753d44" stroke="#d5aa61" stroke-width=".7"/>
+  <path d="M36 61L38.70 69L42.00 72.37" fill="none" stroke="#a66d50" stroke-width="4"/>
+  <path d="M40.00 71.37Q43.00 73.37 46.00 71.37L47.00 73.37Q43.00 75.37 40.00 73.37Z" fill="#753d44" stroke="#d5aa61" stroke-width=".7"/>
+  <path d="M23 33L15.90 47" stroke="#a66d50" stroke-width="5"/>
+  <path d="M25 30Q32 27 39 30L48.90 65Q33 71 16 65Z" fill="#b94759" stroke="#86394c" stroke-width="1.2"/>
+  <path d="M19 64Q32 69 46 64M26 37L23 63M35 38L38 64" fill="none" stroke="#e7b85e" stroke-width="1.7"/>
+  <path d="M24 30L40 59L44 64L30 30" fill="#e2a854"/>
+  <path d="M38 34L43.80 43L47.80 40" fill="none" stroke="#bb835b" stroke-width="4.5"/>
+  <ellipse cx="32" cy="17" rx="10" ry="11" fill="#bb835b"/>
+  <path d="M43 16L46 20L41 22" fill="#bb835b"/>
+  <path d="M22 21Q17 -1 34 2Q47 4 42 14Q32 5 25.0 20Z" fill="#332b33"/>
+  <path d="M20.0 20Q18 38 22.60 48" fill="none" stroke="#332b33" stroke-width="5"/>
+  <circle cx="22.0" cy="26" r="2" fill="#e9bc61"/>
+  <circle cx="38.5" cy="18" r="1.4" fill="#302931"/>
+  <path d="M39.0 25q3 1 5-1" fill="none" stroke="#7d4148" stroke-width="1"/>
+  <circle cx="38.0" cy="13" r="1.4" fill="#a7384e"/>
+  </g><g transform="translate(704 -0.36)" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M27 61L25.60 69L23.89 76.36" fill="none" stroke="#765148" stroke-width="4"/>
+  <path d="M21.89 75.36Q24.89 77.36 27.89 75.36L28.89 77.36Q24.89 79.36 21.89 77.36Z" fill="#753d44" stroke="#d5aa61" stroke-width=".7"/>
+  <path d="M36 61L37.40 69L39.11 71.53" fill="none" stroke="#a66d50" stroke-width="4"/>
+  <path d="M37.11 70.53Q40.11 72.53 43.11 70.53L44.11 72.53Q40.11 74.53 37.11 72.53Z" fill="#753d44" stroke="#d5aa61" stroke-width=".7"/>
+  <path d="M23 33L16.91 47" stroke="#a66d50" stroke-width="5"/>
+  <path d="M25 30Q32 27 39 30L48.47 65Q33 71 16 65Z" fill="#b94759" stroke="#86394c" stroke-width="1.2"/>
+  <path d="M19 64Q32 69 46 64M26 37L23 63M35 38L38 64" fill="none" stroke="#e7b85e" stroke-width="1.7"/>
+  <path d="M24 30L40 59L44 64L30 30" fill="#e2a854"/>
+  <path d="M38 34L42.93 43L46.93 40" fill="none" stroke="#bb835b" stroke-width="4.5"/>
+  <ellipse cx="32" cy="17" rx="10" ry="11" fill="#bb835b"/>
+  <path d="M43 16L46 20L41 22" fill="#bb835b"/>
+  <path d="M22 21Q17 -1 34 2Q47 4 42 14Q32 5 25.0 20Z" fill="#332b33"/>
+  <path d="M20.0 20Q18 38 22.31 48" fill="none" stroke="#332b33" stroke-width="5"/>
+  <circle cx="22.0" cy="26" r="2" fill="#e9bc61"/>
+  <circle cx="38.5" cy="18" r="1.4" fill="#302931"/>
+  <path d="M39.0 25q3 1 5-1" fill="none" stroke="#7d4148" stroke-width="1"/>
+  <circle cx="38.0" cy="13" r="1.4" fill="#a7384e"/>
+  </g><g transform="translate(768 -0.00)" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M27 61L27.00 69L27.00 76.00" fill="none" stroke="#765148" stroke-width="4"/>
+  <path d="M25.00 75.00Q28.00 77.00 31.00 75.00L32.00 77.00Q28.00 79.00 25.00 77.00Z" fill="#753d44" stroke="#d5aa61" stroke-width=".7"/>
+  <path d="M36 61L36.00 69L36.00 71.00" fill="none" stroke="#a66d50" stroke-width="4"/>
+  <path d="M34.00 70.00Q37.00 72.00 40.00 70.00L41.00 72.00Q37.00 74.00 34.00 72.00Z" fill="#753d44" stroke="#d5aa61" stroke-width=".7"/>
+  <path d="M23 33L18.00 47" stroke="#a66d50" stroke-width="5"/>
+  <path d="M25 30Q32 27 39 30L48.00 65Q33 71 16 65Z" fill="#b94759" stroke="#86394c" stroke-width="1.2"/>
+  <path d="M19 64Q32 69 46 64M26 37L23 63M35 38L38 64" fill="none" stroke="#e7b85e" stroke-width="1.7"/>
+  <path d="M24 30L40 59L44 64L30 30" fill="#e2a854"/>
+  <path d="M38 34L42.00 43L46.00 40" fill="none" stroke="#bb835b" stroke-width="4.5"/>
+  <ellipse cx="32" cy="17" rx="10" ry="11" fill="#bb835b"/>
+  <path d="M43 16L46 20L41 22" fill="#bb835b"/>
+  <path d="M22 21Q17 -1 34 2Q47 4 42 14Q32 5 25.0 20Z" fill="#332b33"/>
+  <path d="M20.0 20Q18 38 22.00 48" fill="none" stroke="#332b33" stroke-width="5"/>
+  <circle cx="22.0" cy="26" r="2" fill="#e9bc61"/>
+  <circle cx="38.5" cy="18" r="1.4" fill="#302931"/>
+  <path d="M39.0 25q3 1 5-1" fill="none" stroke="#7d4148" stroke-width="1"/>
+  <circle cx="38.0" cy="13" r="1.4" fill="#a7384e"/>
+  </g><g transform="translate(832 -0.36)" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M27 61L28.40 69L30.11 76.36" fill="none" stroke="#765148" stroke-width="4"/>
+  <path d="M28.11 75.36Q31.11 77.36 34.11 75.36L35.11 77.36Q31.11 79.36 28.11 77.36Z" fill="#753d44" stroke="#d5aa61" stroke-width=".7"/>
+  <path d="M36 61L34.60 69L32.89 71.53" fill="none" stroke="#a66d50" stroke-width="4"/>
+  <path d="M30.89 70.53Q33.89 72.53 36.89 70.53L37.89 72.53Q33.89 74.53 30.89 72.53Z" fill="#753d44" stroke="#d5aa61" stroke-width=".7"/>
+  <path d="M23 33L19.09 47" stroke="#a66d50" stroke-width="5"/>
+  <path d="M25 30Q32 27 39 30L47.53 65Q33 71 16 65Z" fill="#b94759" stroke="#86394c" stroke-width="1.2"/>
+  <path d="M19 64Q32 69 46 64M26 37L23 63M35 38L38 64" fill="none" stroke="#e7b85e" stroke-width="1.7"/>
+  <path d="M24 30L40 59L44 64L30 30" fill="#e2a854"/>
+  <path d="M38 34L41.07 43L45.07 40" fill="none" stroke="#bb835b" stroke-width="4.5"/>
+  <ellipse cx="32" cy="17" rx="10" ry="11" fill="#bb835b"/>
+  <path d="M43 16L46 20L41 22" fill="#bb835b"/>
+  <path d="M22 21Q17 -1 34 2Q47 4 42 14Q32 5 25.0 20Z" fill="#332b33"/>
+  <path d="M20.0 20Q18 38 21.69 48" fill="none" stroke="#332b33" stroke-width="5"/>
+  <circle cx="22.0" cy="26" r="2" fill="#e9bc61"/>
+  <circle cx="38.5" cy="18" r="1.4" fill="#302931"/>
+  <path d="M39.0 25q3 1 5-1" fill="none" stroke="#7d4148" stroke-width="1"/>
+  <circle cx="38.0" cy="13" r="1.4" fill="#a7384e"/>
+  </g><g transform="translate(896 -0.70)" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M27 61L29.70 69L33.00 76.70" fill="none" stroke="#765148" stroke-width="4"/>
+  <path d="M31.00 75.70Q34.00 77.70 37.00 75.70L38.00 77.70Q34.00 79.70 31.00 77.70Z" fill="#753d44" stroke="#d5aa61" stroke-width=".7"/>
+  <path d="M36 61L33.30 69L30.00 72.37" fill="none" stroke="#a66d50" stroke-width="4"/>
+  <path d="M28.00 71.37Q31.00 73.37 34.00 71.37L35.00 73.37Q31.00 75.37 28.00 73.37Z" fill="#753d44" stroke="#d5aa61" stroke-width=".7"/>
+  <path d="M23 33L20.10 47" stroke="#a66d50" stroke-width="5"/>
+  <path d="M25 30Q32 27 39 30L47.10 65Q33 71 16 65Z" fill="#b94759" stroke="#86394c" stroke-width="1.2"/>
+  <path d="M19 64Q32 69 46 64M26 37L23 63M35 38L38 64" fill="none" stroke="#e7b85e" stroke-width="1.7"/>
+  <path d="M24 30L40 59L44 64L30 30" fill="#e2a854"/>
+  <path d="M38 34L40.20 43L44.20 40" fill="none" stroke="#bb835b" stroke-width="4.5"/>
+  <ellipse cx="32" cy="17" rx="10" ry="11" fill="#bb835b"/>
+  <path d="M43 16L46 20L41 22" fill="#bb835b"/>
+  <path d="M22 21Q17 -1 34 2Q47 4 42 14Q32 5 25.0 20Z" fill="#332b33"/>
+  <path d="M20.0 20Q18 38 21.40 48" fill="none" stroke="#332b33" stroke-width="5"/>
+  <circle cx="22.0" cy="26" r="2" fill="#e9bc61"/>
+  <circle cx="38.5" cy="18" r="1.4" fill="#302931"/>
+  <path d="M39.0 25q3 1 5-1" fill="none" stroke="#7d4148" stroke-width="1"/>
+  <circle cx="38.0" cy="13" r="1.4" fill="#a7384e"/>
+  </g><g transform="translate(960 -0.99)" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M27 61L30.82 69L35.49 76.99" fill="none" stroke="#765148" stroke-width="4"/>
+  <path d="M33.49 75.99Q36.49 77.99 39.49 75.99L40.49 77.99Q36.49 79.99 33.49 77.99Z" fill="#753d44" stroke="#d5aa61" stroke-width=".7"/>
+  <path d="M36 61L32.18 69L27.51 73.45" fill="none" stroke="#a66d50" stroke-width="4"/>
+  <path d="M25.51 72.45Q28.51 74.45 31.51 72.45L32.51 74.45Q28.51 76.45 25.51 74.45Z" fill="#753d44" stroke="#d5aa61" stroke-width=".7"/>
+  <path d="M23 33L20.97 47" stroke="#a66d50" stroke-width="5"/>
+  <path d="M25 30Q32 27 39 30L46.73 65Q33 71 16 65Z" fill="#b94759" stroke="#86394c" stroke-width="1.2"/>
+  <path d="M19 64Q32 69 46 64M26 37L23 63M35 38L38 64" fill="none" stroke="#e7b85e" stroke-width="1.7"/>
+  <path d="M24 30L40 59L44 64L30 30" fill="#e2a854"/>
+  <path d="M38 34L39.45 43L43.45 40" fill="none" stroke="#bb835b" stroke-width="4.5"/>
+  <ellipse cx="32" cy="17" rx="10" ry="11" fill="#bb835b"/>
+  <path d="M43 16L46 20L41 22" fill="#bb835b"/>
+  <path d="M22 21Q17 -1 34 2Q47 4 42 14Q32 5 25.0 20Z" fill="#332b33"/>
+  <path d="M20.0 20Q18 38 21.15 48" fill="none" stroke="#332b33" stroke-width="5"/>
+  <circle cx="22.0" cy="26" r="2" fill="#e9bc61"/>
+  <circle cx="38.5" cy="18" r="1.4" fill="#302931"/>
+  <path d="M39.0 25q3 1 5-1" fill="none" stroke="#7d4148" stroke-width="1"/>
+  <circle cx="38.0" cy="13" r="1.4" fill="#a7384e"/>
+  </g><g transform="translate(1024 -1.21)" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M27 61L31.68 69L37.39 77.21" fill="none" stroke="#765148" stroke-width="4"/>
+  <path d="M35.39 76.21Q38.39 78.21 41.39 76.21L42.39 78.21Q38.39 80.21 35.39 78.21Z" fill="#753d44" stroke="#d5aa61" stroke-width=".7"/>
+  <path d="M36 61L31.32 69L25.61 74.71" fill="none" stroke="#a66d50" stroke-width="4"/>
+  <path d="M23.61 73.71Q26.61 75.71 29.61 73.71L30.61 75.71Q26.61 77.71 23.61 75.71Z" fill="#753d44" stroke="#d5aa61" stroke-width=".7"/>
+  <path d="M23 33L21.64 47" stroke="#a66d50" stroke-width="5"/>
+  <path d="M25 30Q32 27 39 30L46.44 65Q33 71 16 65Z" fill="#b94759" stroke="#86394c" stroke-width="1.2"/>
+  <path d="M19 64Q32 69 46 64M26 37L23 63M35 38L38 64" fill="none" stroke="#e7b85e" stroke-width="1.7"/>
+  <path d="M24 30L40 59L44 64L30 30" fill="#e2a854"/>
+  <path d="M38 34L38.88 43L42.88 40" fill="none" stroke="#bb835b" stroke-width="4.5"/>
+  <ellipse cx="32" cy="17" rx="10" ry="11" fill="#bb835b"/>
+  <path d="M43 16L46 20L41 22" fill="#bb835b"/>
+  <path d="M22 21Q17 -1 34 2Q47 4 42 14Q32 5 25.0 20Z" fill="#332b33"/>
+  <path d="M20.0 20Q18 38 20.96 48" fill="none" stroke="#332b33" stroke-width="5"/>
+  <circle cx="22.0" cy="26" r="2" fill="#e9bc61"/>
+  <circle cx="38.5" cy="18" r="1.4" fill="#302931"/>
+  <path d="M39.0 25q3 1 5-1" fill="none" stroke="#7d4148" stroke-width="1"/>
+  <circle cx="38.0" cy="13" r="1.4" fill="#a7384e"/>
+  </g><g transform="translate(1088 -1.35)" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M27 61L32.22 69L38.59 77.35" fill="none" stroke="#765148" stroke-width="4"/>
+  <path d="M36.59 76.35Q39.59 78.35 42.59 76.35L43.59 78.35Q39.59 80.35 36.59 78.35Z" fill="#753d44" stroke="#d5aa61" stroke-width=".7"/>
+  <path d="M36 61L30.78 69L24.41 76.06" fill="none" stroke="#a66d50" stroke-width="4"/>
+  <path d="M22.41 75.06Q25.41 77.06 28.41 75.06L29.41 77.06Q25.41 79.06 22.41 77.06Z" fill="#753d44" stroke="#d5aa61" stroke-width=".7"/>
+  <path d="M23 33L22.06 47" stroke="#a66d50" stroke-width="5"/>
+  <path d="M25 30Q32 27 39 30L46.26 65Q33 71 16 65Z" fill="#b94759" stroke="#86394c" stroke-width="1.2"/>
+  <path d="M19 64Q32 69 46 64M26 37L23 63M35 38L38 64" fill="none" stroke="#e7b85e" stroke-width="1.7"/>
+  <path d="M24 30L40 59L44 64L30 30" fill="#e2a854"/>
+  <path d="M38 34L38.52 43L42.52 40" fill="none" stroke="#bb835b" stroke-width="4.5"/>
+  <ellipse cx="32" cy="17" rx="10" ry="11" fill="#bb835b"/>
+  <path d="M43 16L46 20L41 22" fill="#bb835b"/>
+  <path d="M22 21Q17 -1 34 2Q47 4 42 14Q32 5 25.0 20Z" fill="#332b33"/>
+  <path d="M20.0 20Q18 38 20.84 48" fill="none" stroke="#332b33" stroke-width="5"/>
+  <circle cx="22.0" cy="26" r="2" fill="#e9bc61"/>
+  <circle cx="38.5" cy="18" r="1.4" fill="#302931"/>
+  <path d="M39.0 25q3 1 5-1" fill="none" stroke="#7d4148" stroke-width="1"/>
+  <circle cx="38.0" cy="13" r="1.4" fill="#a7384e"/>
+  </g><g transform="translate(1152 -1.40)" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M27 61L32.40 69L39.00 77.40" fill="none" stroke="#765148" stroke-width="4"/>
+  <path d="M37.00 76.40Q40.00 78.40 43.00 76.40L44.00 78.40Q40.00 80.40 37.00 78.40Z" fill="#753d44" stroke="#d5aa61" stroke-width=".7"/>
+  <path d="M36 61L30.60 69L24.00 77.40" fill="none" stroke="#a66d50" stroke-width="4"/>
+  <path d="M22.00 76.40Q25.00 78.40 28.00 76.40L29.00 78.40Q25.00 80.40 22.00 78.40Z" fill="#753d44" stroke="#d5aa61" stroke-width=".7"/>
+  <path d="M23 33L22.20 47" stroke="#a66d50" stroke-width="5"/>
+  <path d="M25 30Q32 27 39 30L46.20 65Q33 71 16 65Z" fill="#b94759" stroke="#86394c" stroke-width="1.2"/>
+  <path d="M19 64Q32 69 46 64M26 37L23 63M35 38L38 64" fill="none" stroke="#e7b85e" stroke-width="1.7"/>
+  <path d="M24 30L40 59L44 64L30 30" fill="#e2a854"/>
+  <path d="M38 34L38.40 43L42.40 40" fill="none" stroke="#bb835b" stroke-width="4.5"/>
+  <ellipse cx="32" cy="17" rx="10" ry="11" fill="#bb835b"/>
+  <path d="M43 16L46 20L41 22" fill="#bb835b"/>
+  <path d="M22 21Q17 -1 34 2Q47 4 42 14Q32 5 25.0 20Z" fill="#332b33"/>
+  <path d="M20.0 20Q18 38 20.80 48" fill="none" stroke="#332b33" stroke-width="5"/>
+  <circle cx="22.0" cy="26" r="2" fill="#e9bc61"/>
+  <circle cx="38.5" cy="18" r="1.4" fill="#302931"/>
+  <path d="M39.0 25q3 1 5-1" fill="none" stroke="#7d4148" stroke-width="1"/>
+  <circle cx="38.0" cy="13" r="1.4" fill="#a7384e"/>
+  </g><g transform="translate(1216 -1.35)" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M27 61L32.22 69L38.59 76.06" fill="none" stroke="#765148" stroke-width="4"/>
+  <path d="M36.59 75.06Q39.59 77.06 42.59 75.06L43.59 77.06Q39.59 79.06 36.59 77.06Z" fill="#753d44" stroke="#d5aa61" stroke-width=".7"/>
+  <path d="M36 61L30.78 69L24.41 77.35" fill="none" stroke="#a66d50" stroke-width="4"/>
+  <path d="M22.41 76.35Q25.41 78.35 28.41 76.35L29.41 78.35Q25.41 80.35 22.41 78.35Z" fill="#753d44" stroke="#d5aa61" stroke-width=".7"/>
+  <path d="M23 33L22.06 47" stroke="#a66d50" stroke-width="5"/>
+  <path d="M25 30Q32 27 39 30L46.26 65Q33 71 16 65Z" fill="#b94759" stroke="#86394c" stroke-width="1.2"/>
+  <path d="M19 64Q32 69 46 64M26 37L23 63M35 38L38 64" fill="none" stroke="#e7b85e" stroke-width="1.7"/>
+  <path d="M24 30L40 59L44 64L30 30" fill="#e2a854"/>
+  <path d="M38 34L38.52 43L42.52 40" fill="none" stroke="#bb835b" stroke-width="4.5"/>
+  <ellipse cx="32" cy="17" rx="10" ry="11" fill="#bb835b"/>
+  <path d="M43 16L46 20L41 22" fill="#bb835b"/>
+  <path d="M22 21Q17 -1 34 2Q47 4 42 14Q32 5 25.0 20Z" fill="#332b33"/>
+  <path d="M20.0 20Q18 38 20.84 48" fill="none" stroke="#332b33" stroke-width="5"/>
+  <circle cx="22.0" cy="26" r="2" fill="#e9bc61"/>
+  <circle cx="38.5" cy="18" r="1.4" fill="#302931"/>
+  <path d="M39.0 25q3 1 5-1" fill="none" stroke="#7d4148" stroke-width="1"/>
+  <circle cx="38.0" cy="13" r="1.4" fill="#a7384e"/>
+  </g><g transform="translate(1280 -1.21)" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M27 61L31.68 69L37.39 74.71" fill="none" stroke="#765148" stroke-width="4"/>
+  <path d="M35.39 73.71Q38.39 75.71 41.39 73.71L42.39 75.71Q38.39 77.71 35.39 75.71Z" fill="#753d44" stroke="#d5aa61" stroke-width=".7"/>
+  <path d="M36 61L31.32 69L25.61 77.21" fill="none" stroke="#a66d50" stroke-width="4"/>
+  <path d="M23.61 76.21Q26.61 78.21 29.61 76.21L30.61 78.21Q26.61 80.21 23.61 78.21Z" fill="#753d44" stroke="#d5aa61" stroke-width=".7"/>
+  <path d="M23 33L21.64 47" stroke="#a66d50" stroke-width="5"/>
+  <path d="M25 30Q32 27 39 30L46.44 65Q33 71 16 65Z" fill="#b94759" stroke="#86394c" stroke-width="1.2"/>
+  <path d="M19 64Q32 69 46 64M26 37L23 63M35 38L38 64" fill="none" stroke="#e7b85e" stroke-width="1.7"/>
+  <path d="M24 30L40 59L44 64L30 30" fill="#e2a854"/>
+  <path d="M38 34L38.88 43L42.88 40" fill="none" stroke="#bb835b" stroke-width="4.5"/>
+  <ellipse cx="32" cy="17" rx="10" ry="11" fill="#bb835b"/>
+  <path d="M43 16L46 20L41 22" fill="#bb835b"/>
+  <path d="M22 21Q17 -1 34 2Q47 4 42 14Q32 5 25.0 20Z" fill="#332b33"/>
+  <path d="M20.0 20Q18 38 20.96 48" fill="none" stroke="#332b33" stroke-width="5"/>
+  <circle cx="22.0" cy="26" r="2" fill="#e9bc61"/>
+  <circle cx="38.5" cy="18" r="1.4" fill="#302931"/>
+  <path d="M39.0 25q3 1 5-1" fill="none" stroke="#7d4148" stroke-width="1"/>
+  <circle cx="38.0" cy="13" r="1.4" fill="#a7384e"/>
+  </g><g transform="translate(1344 -0.99)" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M27 61L30.82 69L35.49 73.45" fill="none" stroke="#765148" stroke-width="4"/>
+  <path d="M33.49 72.45Q36.49 74.45 39.49 72.45L40.49 74.45Q36.49 76.45 33.49 74.45Z" fill="#753d44" stroke="#d5aa61" stroke-width=".7"/>
+  <path d="M36 61L32.18 69L27.51 76.99" fill="none" stroke="#a66d50" stroke-width="4"/>
+  <path d="M25.51 75.99Q28.51 77.99 31.51 75.99L32.51 77.99Q28.51 79.99 25.51 77.99Z" fill="#753d44" stroke="#d5aa61" stroke-width=".7"/>
+  <path d="M23 33L20.97 47" stroke="#a66d50" stroke-width="5"/>
+  <path d="M25 30Q32 27 39 30L46.73 65Q33 71 16 65Z" fill="#b94759" stroke="#86394c" stroke-width="1.2"/>
+  <path d="M19 64Q32 69 46 64M26 37L23 63M35 38L38 64" fill="none" stroke="#e7b85e" stroke-width="1.7"/>
+  <path d="M24 30L40 59L44 64L30 30" fill="#e2a854"/>
+  <path d="M38 34L39.45 43L43.45 40" fill="none" stroke="#bb835b" stroke-width="4.5"/>
+  <ellipse cx="32" cy="17" rx="10" ry="11" fill="#bb835b"/>
+  <path d="M43 16L46 20L41 22" fill="#bb835b"/>
+  <path d="M22 21Q17 -1 34 2Q47 4 42 14Q32 5 25.0 20Z" fill="#332b33"/>
+  <path d="M20.0 20Q18 38 21.15 48" fill="none" stroke="#332b33" stroke-width="5"/>
+  <circle cx="22.0" cy="26" r="2" fill="#e9bc61"/>
+  <circle cx="38.5" cy="18" r="1.4" fill="#302931"/>
+  <path d="M39.0 25q3 1 5-1" fill="none" stroke="#7d4148" stroke-width="1"/>
+  <circle cx="38.0" cy="13" r="1.4" fill="#a7384e"/>
+  </g><g transform="translate(1408 -0.70)" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M27 61L29.70 69L33.00 72.37" fill="none" stroke="#765148" stroke-width="4"/>
+  <path d="M31.00 71.37Q34.00 73.37 37.00 71.37L38.00 73.37Q34.00 75.37 31.00 73.37Z" fill="#753d44" stroke="#d5aa61" stroke-width=".7"/>
+  <path d="M36 61L33.30 69L30.00 76.70" fill="none" stroke="#a66d50" stroke-width="4"/>
+  <path d="M28.00 75.70Q31.00 77.70 34.00 75.70L35.00 77.70Q31.00 79.70 28.00 77.70Z" fill="#753d44" stroke="#d5aa61" stroke-width=".7"/>
+  <path d="M23 33L20.10 47" stroke="#a66d50" stroke-width="5"/>
+  <path d="M25 30Q32 27 39 30L47.10 65Q33 71 16 65Z" fill="#b94759" stroke="#86394c" stroke-width="1.2"/>
+  <path d="M19 64Q32 69 46 64M26 37L23 63M35 38L38 64" fill="none" stroke="#e7b85e" stroke-width="1.7"/>
+  <path d="M24 30L40 59L44 64L30 30" fill="#e2a854"/>
+  <path d="M38 34L40.20 43L44.20 40" fill="none" stroke="#bb835b" stroke-width="4.5"/>
+  <ellipse cx="32" cy="17" rx="10" ry="11" fill="#bb835b"/>
+  <path d="M43 16L46 20L41 22" fill="#bb835b"/>
+  <path d="M22 21Q17 -1 34 2Q47 4 42 14Q32 5 25.0 20Z" fill="#332b33"/>
+  <path d="M20.0 20Q18 38 21.40 48" fill="none" stroke="#332b33" stroke-width="5"/>
+  <circle cx="22.0" cy="26" r="2" fill="#e9bc61"/>
+  <circle cx="38.5" cy="18" r="1.4" fill="#302931"/>
+  <path d="M39.0 25q3 1 5-1" fill="none" stroke="#7d4148" stroke-width="1"/>
+  <circle cx="38.0" cy="13" r="1.4" fill="#a7384e"/>
+  </g><g transform="translate(1472 -0.36)" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M27 61L28.40 69L30.11 71.53" fill="none" stroke="#765148" stroke-width="4"/>
+  <path d="M28.11 70.53Q31.11 72.53 34.11 70.53L35.11 72.53Q31.11 74.53 28.11 72.53Z" fill="#753d44" stroke="#d5aa61" stroke-width=".7"/>
+  <path d="M36 61L34.60 69L32.89 76.36" fill="none" stroke="#a66d50" stroke-width="4"/>
+  <path d="M30.89 75.36Q33.89 77.36 36.89 75.36L37.89 77.36Q33.89 79.36 30.89 77.36Z" fill="#753d44" stroke="#d5aa61" stroke-width=".7"/>
+  <path d="M23 33L19.09 47" stroke="#a66d50" stroke-width="5"/>
+  <path d="M25 30Q32 27 39 30L47.53 65Q33 71 16 65Z" fill="#b94759" stroke="#86394c" stroke-width="1.2"/>
+  <path d="M19 64Q32 69 46 64M26 37L23 63M35 38L38 64" fill="none" stroke="#e7b85e" stroke-width="1.7"/>
+  <path d="M24 30L40 59L44 64L30 30" fill="#e2a854"/>
+  <path d="M38 34L41.07 43L45.07 40" fill="none" stroke="#bb835b" stroke-width="4.5"/>
+  <ellipse cx="32" cy="17" rx="10" ry="11" fill="#bb835b"/>
+  <path d="M43 16L46 20L41 22" fill="#bb835b"/>
+  <path d="M22 21Q17 -1 34 2Q47 4 42 14Q32 5 25.0 20Z" fill="#332b33"/>
+  <path d="M20.0 20Q18 38 21.69 48" fill="none" stroke="#332b33" stroke-width="5"/>
+  <circle cx="22.0" cy="26" r="2" fill="#e9bc61"/>
+  <circle cx="38.5" cy="18" r="1.4" fill="#302931"/>
+  <path d="M39.0 25q3 1 5-1" fill="none" stroke="#7d4148" stroke-width="1"/>
+  <circle cx="38.0" cy="13" r="1.4" fill="#a7384e"/>
+  </g></svg>

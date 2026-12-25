@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#243c53">
+  <meta name="description" content="Pick a side in Arjun and Kavya's Joota Chhupai: a tiny wedding courtyard chase.">
+  <title>Joota Chhupai — Arjun &amp; Kavya</title>
+  <link rel="stylesheet" href="game.css">
+</head>
+<body>
+  <main>
+    <section id="menu-screen" class="menu-screen" aria-labelledby="game-title">
+      <header class="menu-top"><a href="../#game" data-i18n="back">← Back to the invitation</a><div class="language-choice"><button data-lang="en" aria-label="English">EN</button><span>/</span><button data-lang="hi" aria-label="हिन्दी">हिंदी</button><span aria-hidden="true">/</span><button data-lang="bgc">हरियाणवी</button></div></header>
+      <div class="menu-heading"><p class="eyebrow">ARJUN + KAVYA · UDAIPUR 2030</p><img class="menu-shoes" src="assets/shoes.svg" alt="" width="100" height="100"><h1 id="game-title" data-i18n="title">Joota Chhupai</h1><p class="menu-subtitle" data-i18n="tagline">Two families. One pair of shoes.</p></div>
+      <div class="difficulty-choice"><label for="difficulty" data-i18n="difficulty">Difficulty</label><select id="difficulty" aria-describedby="difficulty-hint"><option value="easy" data-i18n="easy">Easy</option><option value="normal" selected data-i18n="normal">Normal</option><option value="hard" data-i18n="hard">Hard</option></select><p id="difficulty-hint" data-i18n="difficultyHint"></p></div>
+      <div class="factions">
+        <button class="faction bride" data-team="bride"><span class="portrait bride-portrait" aria-hidden="true"></span><span class="faction-caption" data-i18n="teamBride">TEAM KAVYA</span><strong data-i18n="supportBride">I support the bride</strong><span data-i18n="brideMission">Stun the groom, steal his shoes, and hold them at the final whistle.</span><small data-best="bride"></small><span class="choose-arrow" aria-hidden="true">↗</span></button>
+        <button class="faction groom" data-team="groom"><span class="portrait groom-portrait" aria-hidden="true"></span><span class="faction-caption" data-i18n="teamGroom">TEAM ARJUN</span><strong data-i18n="supportGroom">I support the groom</strong><span data-i18n="groomMission">Play a groomsman. Protect Arjun and recover the shoes before time runs out.</span><small data-best="groom"></small><span class="choose-arrow" aria-hidden="true">↗</span></button>
+      </div>
+      <div class="menu-bottom"><p data-i18n="roundInfo">60 seconds · one player · no sign-up</p><p class="control-hint" data-i18n="menuControls">Phone: turn sideways. Joystick + Dash + Stun. Keyboard: arrows / WASD, Space, E.</p><button id="menu-sound" class="text-button" data-i18n="soundOn">Sound on</button><p id="storage-note" hidden data-i18n="noStorage">Scores cannot be saved in this browser. You can still play.</p><p id="load-error" role="alert" hidden data-i18n="loadError">The game couldn't load. Check your connection and reload this page.</p><noscript>This game needs JavaScript. <a href="../">Return to the invitation</a>.</noscript></div>
+    </section>
+
+    <section id="play-screen" class="play-screen" aria-label="Joota Chhupai game" hidden>
+      <header class="game-hud"><div class="team-heading"><span id="team-label"></span><small id="wave-status"></small><small id="shoe-status" role="status" aria-live="polite"></small></div><div class="clock"><span class="clock-caption" data-i18n="timeLeft">TIME LEFT</span><strong id="timer">1:00</strong></div><div class="hud-actions"><button id="game-sound" data-i18n="soundOn">Sound on</button><button id="fullscreen" data-i18n="fullscreen">Full screen</button><button id="pause" data-i18n="pause">Pause</button></div></header>
+      <div class="game-layout">
+        <div class="movement-panel"><span class="control-label" data-i18n="move">MOVE</span><div id="joystick" class="joystick" role="group" aria-label="Movement joystick" data-aria="joystick"><span class="joystick-cross" aria-hidden="true"></span><span id="joystick-knob" class="joystick-knob" aria-hidden="true"></span></div><small data-i18n="moveHint">Drag to move</small></div>
+        <div class="board-wrap"><div id="board"></div><p id="game-toast" role="status" aria-live="polite"></p><div id="loading" data-i18n="loading">Opening the courtyard…</div></div>
+        <div class="ability-panel"><button id="stun" class="ability stun"><span aria-hidden="true">✴</span><strong data-i18n="stun">STUN</strong><small id="stun-cooldown" data-i18n="ready">Ready</small></button><button id="dash" class="ability dash"><span aria-hidden="true">↗</span><strong data-i18n="dash">DASH</strong><small id="dash-cooldown" data-i18n="ready">Ready</small></button><button id="trap" class="ability trap"><span aria-hidden="true">❀</span><strong data-i18n="trap">TRAP</strong><small id="trap-cooldown" data-i18n="ready">Ready</small></button><small class="keyboard-hint">E / SPACE</small></div>
+      </div>
+      <footer class="game-footer"><span id="mission"></span><span class="legend"><i class="legend-bride"></i><span data-i18n="bridesmaids">Bridesmaids</span><i class="legend-groom"></i><span data-i18n="groomsmen">Groomsmen</span><i class="legend-groomName"></i><span data-i18n="groomName">Arjun</span></span></footer>
+    </section>
+
+    <dialog id="pause-dialog" class="game-dialog" aria-labelledby="pause-title"><div class="rotate-symbol" aria-hidden="true">↻</div><h2 id="pause-title"></h2><p id="pause-description"></p><div class="dialog-buttons"><button id="resume" class="primary" data-i18n="resume">Keep playing</button><button id="pause-teams" data-i18n="chooseSide">Choose a side</button></div></dialog>
+    <dialog id="result-dialog" class="game-dialog result-dialog" aria-labelledby="result-title"><img src="assets/shoes.svg" width="80" height="80" alt=""><p class="eyebrow" id="result-kicker"></p><h2 id="result-title"></h2><p id="result-description"></p><div class="result-score"><span data-i18n="score">YOUR SCORE</span><strong id="score">0</strong><small id="personal-best"></small></div><div class="dialog-buttons"><button id="again" class="primary" data-i18n="again">One more round</button><button id="result-teams" data-i18n="otherSide">Try the other side</button></div><a href="../#game" class="return-link" data-i18n="back">← Back to the invitation</a></dialog>
+  </main>
+  <script src="vendor/phaser-3.90.0.min.js"></script>
+  <script type="module" src="game.js"></script>
+</body>
+</html>
